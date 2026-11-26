@@ -1,0 +1,85 @@
+# Grouping of raw PyPSA-Eur carrier names into the technology labels used in the plots.
+# Ported from mscthesis/functions/commons.py (PATTERN_GROUPS / map_technology), 2026-11-26.
+#
+# Rules are checked in order; the first match wins.
+#   exact:    raw carrier equal to one of these (case-insensitive)
+#   contains: raw carrier contains one of these substrings (case-insensitive)
+# Carriers that match nothing keep their name in title case.
+#
+# Fixes with respect to the thesis version:
+#   - the entry (['TYNDP2020_30', 'relation']) had no group: its characters were used as patterns,
+#     so every unmatched carrier containing 2, 0, 3 or _ became "relation" and was dropped from the
+#     dispatch plots (H2 Fuel Cell, H2 turbine, H2 CHP, NH3, H2 for industry, ...)
+#   - patterns with capitals never matched (labels are lower-cased): H2 Fuel Cell, H2 turbine,
+#     non-sequestered HVC, Load
+#   - "gas" was checked before "biogas", so biogas became Natural gas
+#   - "ac" as a substring matched e.g. "agriculture machinery electric"; AC and DC are now exact
+#   - load shedding generators get their own groups (raw names, not nice names, are used now)
+
+groups:
+  - {group: Load shedding, exact: [elec load]}
+  - {group: Heat shedding, exact: [heat shed]}
+  - {group: relation, exact: [relation]}
+  - {group: DAC, contains: [dac]}
+
+  # hydro (the dispatch plots split PHS into charger/discharger by direction)
+  - {group: Reservoir & Dam, exact: [hydro], contains: [reservoir, dam]}
+  - {group: Run of river, exact: [ror], contains: [run of river]}
+  - {group: Pumped hydro storage, exact: [phs], contains: [pumped hydro]}
+
+  # wind and solar (solar thermal before solar)
+  - {group: Offshore wind, contains: [offwind, offshore wind]}
+  - {group: Onshore wind, contains: [onwind, onshore wind]}
+  - {group: Solar thermal, contains: [solar thermal]}
+  - {group: Solar PV, contains: [solar]}
+
+  # heat
+  - {group: Heat pump, contains: [heat pump, " hvac"]}
+  - {group: Heat vent, contains: [heat vent]}
+  - {group: Resistive heater, contains: [resistive heater, electric heater]}
+  - {group: Water pits, contains: [water pits]}
+  - {group: Water tanks, contains: [water tanks]}
+
+  # batteries and EVs
+  - {group: Battery, contains: [battery, bev]}
+  - {group: V2G, contains: [v2g, charger, discharger]}
+
+  # boilers and CHP
+  - {group: Biomass boiler, contains: [biomass boiler, wood boiler]}
+  - {group: Gas boiler, contains: [gas boiler]}
+  - {group: CHP, contains: [chp]}
+
+  # hydrogen (before the generic fuels)
+  - {group: Fuel cell, contains: [fuel cell]}
+  - {group: H2 Turbine, contains: [h2 turbine]}
+  - {group: H2 storage, contains: [h2 store]}
+  - {group: H2 network, contains: [h2 network, h2 pipeline]}
+  - {group: H2 electrolysis, contains: [electrolys]}
+  - {group: SMR, contains: [smr]}
+
+  # fuels
+  - {group: OCGT, contains: [ocgt, open-cycle gas]}
+  - {group: CCGT, contains: [ccgt, combined-cycle gas]}
+  - {group: Gas pipeline, contains: [gas pipeline]}
+  - {group: Biogas, contains: [biogas, biomethane]}
+  - {group: Natural gas, contains: [natural gas, gas]}
+  - {group: Oil, contains: [oil]}
+  - {group: Nuclear, contains: [nuclear]}
+  - {group: Biomass, contains: [solid biomass, biomass]}
+
+  # synfuels / P2X
+  - {group: Methanation, contains: [methanation, sabatier, methanolisation]}
+  - {group: Helmeth, contains: [helmeth]}
+  - {group: Fischer-Tropsch, contains: [fischer-tropsch, kerosene, naphtha]}
+  - {group: Methanol, contains: [methanol]}
+  - {group: Process emissions, contains: [process emissions]}
+
+  # CCS
+  - {group: CCS, contains: [carbon capture, sequestr, ccs, co2, for industry cc, direct air capture]}
+  - {group: Ammonia cracker, contains: [ammonia]}
+
+  # grids
+  - {group: El. transmission lines, contains: [transmission]}
+  - {group: El. distribution grid, exact: [ac, dc], contains: [distribution]}
+
+  - {group: HVC, contains: [non-sequestered hvc]}

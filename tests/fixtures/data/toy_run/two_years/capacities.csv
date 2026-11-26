@@ -1,0 +1,8 @@
+component,name,carrier,country,extendable,nom,nom_min,nom_max,nom_opt,capital_cost,bus,efficiency,marginal_cost,p_min_pu,p_max_pu,lifetime,bus0,bus1,bus2,efficiency2,length
+Generator,DE0 0 onwind,wind,DE,True,0.0,0.0,inf,246.980654551007,100000.0,DE0 0,1.0,0.1,0.0,1.0,inf,,,,,
+Generator,DE0 0 OCGT,gas,DE,True,0.0,0.0,inf,65.72361309319854,40000.0,DE0 0,1.0,80.0,0.0,1.0,inf,,,,,
+Generator,DE0 0 gas supply,gas supply,DE,False,100000.0,0.0,inf,100000.0,0.0,DE0 0 gas,1.0,30.0,0.0,1.0,inf,,,,,
+Link,DE0 0 CHP,CHP,DE,True,0.0,0.0,inf,85.24852021218783,30000.0,,0.4,0.0,0.0,1.0,inf,DE0 0 gas,DE0 0,DE0 0 heat,0.45,0.0
+Link,DE0 0 heat pump,heat pump,DE,True,0.0,0.0,inf,28.97439063384497,20000.0,,3.0,0.0,0.0,1.0,inf,DE0 0,DE0 0 heat,,1.0,0.0
+Store,DE0 0 battery,battery,DE,True,0.0,0.0,inf,1054.0748155887482,10000.0,DE0 0,,0.0,,,inf,,,,,
+Store,DE0 0 urban central water tanks,urban central water tanks,DE,True,0.0,0.0,inf,1918.6050802133632,500.0,DE0 0 heat,,0.0,,,inf,,,,,

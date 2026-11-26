@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multiyear-analysis"
+version = "0.1.0"
+description = "Analysis and figures of the multi-year PyPSA-Eur resilience paper, from extracted data"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy", "pyarrow", "pyyaml", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ipykernel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

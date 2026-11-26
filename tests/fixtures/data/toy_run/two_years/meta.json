@@ -1,0 +1,388 @@
+{
+  "run": "toy_run",
+  "scenario": "two_years",
+  "networks": {
+    "design": {
+      "datasets": {
+        "snapshots": {
+          "files": [
+            "snapshots.csv"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "summary": {
+          "files": [
+            "summary.csv"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "prices": {
+          "files": [
+            "prices.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "global_constraints": {
+          "files": [
+            "global_constraints.csv"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "generation_by_carrier": {
+          "files": [
+            "generation_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "availability_by_carrier": {
+          "files": [
+            "availability_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p0_by_carrier": {
+          "files": [
+            "link_p0_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p1_by_carrier": {
+          "files": [
+            "link_p1_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p2_by_carrier": {
+          "files": [
+            "link_p2_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p3_by_carrier": {
+          "files": [
+            "link_p3_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p4_by_carrier": {
+          "files": [
+            "link_p4_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "store_e_by_carrier": {
+          "files": [
+            "store_e_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "store_p_by_carrier": {
+          "files": [
+            "store_p_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "storage_unit_p_by_carrier": {
+          "files": [
+            "storage_unit_p_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "storage_unit_soc_by_carrier": {
+          "files": [
+            "storage_unit_soc_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "load_by_carrier": {
+          "files": [
+            "load_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "supply_by_carrier": {
+          "files": [
+            "supply_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "withdrawal_by_carrier": {
+          "files": [
+            "withdrawal_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686717.0089707,
+          "extracted_at": "2026-11-26T10:52:00",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        }
+      },
+      "checks": {
+        "weightings": "ok"
+      },
+      "source": "/tmp/tmpv0q40fa4/results/toy_run/two_years/networks/base_s_1___2050.nc",
+      "source_mtime": 1795686717.0089707,
+      "role": "design",
+      "weather_year": null,
+      "resolution": null,
+      "checked_at": "2026-11-26T10:52:00"
+    },
+    "val_wy2001_3H": {
+      "datasets": {
+        "snapshots": {
+          "files": [
+            "snapshots.csv"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "summary": {
+          "files": [
+            "summary.csv"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "shedding": {
+          "files": [
+            "shedding.parquet",
+            "shedding_generators.csv"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "prices": {
+          "files": [
+            "prices.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "global_constraints": {
+          "files": [
+            "global_constraints.csv"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "generation_by_carrier": {
+          "files": [
+            "generation_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "availability_by_carrier": {
+          "files": [
+            "availability_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p0_by_carrier": {
+          "files": [
+            "link_p0_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p1_by_carrier": {
+          "files": [
+            "link_p1_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p2_by_carrier": {
+          "files": [
+            "link_p2_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p3_by_carrier": {
+          "files": [
+            "link_p3_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "link_p4_by_carrier": {
+          "files": [
+            "link_p4_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "store_e_by_carrier": {
+          "files": [
+            "store_e_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "store_p_by_carrier": {
+          "files": [
+            "store_p_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "storage_unit_p_by_carrier": {
+          "files": [
+            "storage_unit_p_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "storage_unit_soc_by_carrier": {
+          "files": [
+            "storage_unit_soc_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "load_by_carrier": {
+          "files": [
+            "load_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "supply_by_carrier": {
+          "files": [
+            "supply_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        },
+        "withdrawal_by_carrier": {
+          "files": [
+            "withdrawal_by_carrier.parquet"
+          ],
+          "source_mtime": 1795686718.728971,
+          "extracted_at": "2026-11-26T10:52:01",
+          "code_commit": "unknown",
+          "pypsa_version": "1.4.0"
+        }
+      },
+      "checks": {
+        "weightings": "ok",
+        "capacities_match": "ok"
+      },
+      "source": "/tmp/tmpv0q40fa4/results/toy_run/two_years/networks/weather_year_2001_3H_base_s_1___2050.nc",
+      "source_mtime": 1795686718.728971,
+      "role": "validation",
+      "weather_year": 2001,
+      "resolution": "3H",
+      "checked_at": "2026-11-26T10:52:01"
+    }
+  },
+  "scenario_datasets": {
+    "buses": {
+      "files": [
+        "buses.csv"
+      ],
+      "source_mtime": 1795686717.0089707,
+      "extracted_at": "2026-11-26T10:52:00",
+      "code_commit": "unknown",
+      "pypsa_version": "1.4.0"
+    },
+    "capacities": {
+      "files": [
+        "capacities.csv"
+      ],
+      "source_mtime": 1795686717.0089707,
+      "extracted_at": "2026-11-26T10:52:00",
+      "code_commit": "unknown",
+      "pypsa_version": "1.4.0"
+    }
+  },
+  "design_source": "/tmp/tmpv0q40fa4/results/toy_run/two_years/networks/base_s_1___2050.nc"
+}

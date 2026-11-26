@@ -1,0 +1,10 @@
+# Extracted data is downloaded from Sophia (sync.bat), not versioned for now.
+# Only the top-level data folder: tests/fixtures/data is versioned.
+/data/
+
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/

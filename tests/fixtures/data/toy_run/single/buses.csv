@@ -1,0 +1,4 @@
+name,carrier,location,country,x,y,unit
+DE0 0,AC,DE0 0,DE,10.0,51.0,
+DE0 0 heat,urban central heat,DE0 0,DE,10.0,51.0,
+DE0 0 gas,gas,DE0 0,DE,10.0,51.0,

@@ -1,0 +1,3 @@
+name,carrier,type,bus,sign,marginal_cost,time_varying_cost
+DE0 0 low voltage load shedding,elec load,electricity,DE0 0,1.0,10000.0,False
+DE0 0 heat shedding,heat shed,heat,DE0 0 heat,1.0,50000.0,False
