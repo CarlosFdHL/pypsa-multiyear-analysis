@@ -1,0 +1,31 @@
+# Effect of the order in which weather years are added to a multi-year design
+# (notebooks/year_order_effect.ipynb). New orderings: add an entry to `profiles`.
+
+# Out-of-sample validation years (never part of a design)
+val_years: [1962, 1965, 1996]
+
+# Segments per weather year: the scenario with k years is <prefix>_<years>_<k * seg_per_year>seg
+seg_per_year: 626
+
+# Load shedding shown in the curves: electricity, heat or total
+kind: total
+
+profiles:
+  - run: multi_year_fixed_res_per_year_shuffled2
+    label: arbitrary order (shuffled2)
+    year_sequence: [1985, 1946, 1964, 1953, 1986, 1984, 1963, 1958, 1941]
+    color: "#d9572b"
+    ls: "-"
+    marker: o
+  - run: multi_year_greedy
+    label: greedy (most stressful first)
+    year_sequence: [1958, 1941, 1984, 1986, 1946, 1963, 1953, 1964]   # 9th year (1985) not run yet
+    color: "#1b9e77"
+    ls: "--"
+    marker: s
+  - run: multi_year_anti_greedy
+    label: anti-greedy (mildest first)
+    year_sequence: [1958, 1964, 1985, 1953, 1946, 1963, 1986, 1941, 1984]
+    color: "0.45"
+    ls: ":"
+    marker: "^"

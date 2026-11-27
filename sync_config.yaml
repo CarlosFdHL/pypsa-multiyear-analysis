@@ -1,8 +1,8 @@
 # Settings for downloading extracted data from Sophia. Run with: sync.bat (Windows) or ./sync.sh
 # Only files that are new or changed on Sophia are downloaded.
 
-# Host as written in your ~/.ssh/config
-host: sophia.dtu.dk
+# Host alias as written in your ~/.ssh/config (the alias sets User cfede and the key)
+host: sophia
 
 # Data folder of the extraction repo (pypsa-network-extraction) on Sophia
 remote_data_dir: ~/projects/pypsa-network-extraction/data
@@ -11,4 +11,6 @@ remote_data_dir: ~/projects/pypsa-network-extraction/data
 local_data_dir: data
 
 # Runs to download: all, or a list of run names
-runs: all
+runs: 
+# - yearly_3H
+- multi_year_greedy
